@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vogue - Clothing Website</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!--- favicon -->
+    <link
+      rel="shortcut icon"
+      href="./images/favicon.ico.png"
+      type="image/x-icon"
+    />
+
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <p>
+          10% DISCOUNT FOR REGISTERED USERS & FREE SHIPPING FOR ORDERS OVER $70
+          PLUS FREE RETURNS
+        </p>
+      </div>
+      <nav class="navbar">
+        <div class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="index.html" 
+              >HOME <i class="fa-solid fa-house icon"></i
+            ></a>
+          </li>
+          <li>
+            <a href="about.html" class="active">ABOUT <i class="fas fa-info-circle"></i></a>
+          </li>
+          <li class="dropdown">
+            <a href="#">SHOP <i class="fas fa-shopping-bag"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="shop-mens.html">Men</a></li>
+              <li><a href="shop-womens.html">Women</a></li>
+              <li><a href="shop-kids.html">Kids</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="gallery.html"
+              >CATALOG <i class="fa-solid fa-images"></i
+            ></a>
+          </li>
+          <li>
+            <a href="contact.html"
+              >CONTACT <i class="fa-solid fa-headset icon"></i
+            ></a>
+          </li>
+        </ul>
+        <div class="brand">Vogue</div>
+        <div class="icons">
+          <a href="#"><i class="fa-solid fa-magnifying-glass icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-user icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-heart icon1"></i></a>
+          <a href="#"><i class="fas fa-shopping-cart shopbag icon1"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero About Section -->
+    <section class="about-hero">
+      <div class="about-content1">
+        <div class="image-block">
+          <img
+            src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&q=80"
+            alt="Vogue Store"
+          />
+        </div>
+        <div class="text-block">
+          <h4>ABOUT US</h4>
+          <h2>YOUR FASHION DESTINATION</h2>
+          <p>
+            Discover the latest trends and timeless styles at VOGUE, Colombo's
+            premier clothing shop. Offering a curated selection of fashionable
+            apparel for all occasions, we cater to every taste and style. Visit
+            us today and elevate your wardrobe with our exclusive collections.
+          </p>
+          <a href="shop.html" class="btn">Shop Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story-section">
+      <div class="story-container">
+        <div class="section-header">
+          <h4>OUR JOURNEY</h4>
+          <h2>THE VOGUE STORY</h2>
+        </div>
+        <div class="story-content">
+          <div class="story-text">
+            <p>
+              Founded in 2014, Vogue began as a small boutique in the heart of
+              Colombo with a simple vision: to make high-quality, fashionable
+              clothing accessible to everyone. What started as a passion project
+              has grown into one of the region's most trusted fashion
+              destinations.
+            </p>
+            <p>
+              Over the years, we've built strong relationships with leading
+              fashion brands and designers, allowing us to offer an extensive
+              collection that caters to diverse styles and preferences. Our
+              commitment to quality, affordability, and customer satisfaction
+              has been the cornerstone of our success.
+            </p>
+            <p>
+              Today, Vogue serves thousands of satisfied customers, helping them
+              express their individuality through fashion. We continue to
+              evolve, staying ahead of trends while maintaining the personal
+              touch that our customers love.
+            </p>
+          </div>
+          <div>
+            <div class="timeline-item">
+              <div class="timeline-year">2014</div>
+              <div class="timeline-text">
+                Vogue opens its first store in Colombo, offering curated fashion
+                for the local community.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2017</div>
+              <div class="timeline-text">
+                Expanded our collection to include international brands and
+                designer collaborations.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2020</div>
+              <div class="timeline-text">
+                Launched our online store, reaching customers across the
+                country.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2024</div>
+              <div class="timeline-text">
+                Celebrating 10 years of style, quality, and customer
+                satisfaction.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision, Mission, Values Section -->
+    <section class="vmv-section">
+      <div class="vmv-container">
+        <div class="section-header">
+          <h4>WHAT DRIVES US</h4>
+          <h2>VISION, MISSION & VALUES</h2>
+        </div>
+        <div class="vmv-grid">
+          <div class="vmv-card">
+            <div class="vmv-icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3>Our Vision</h3>
+            <p>
+              To become the leading fashion destination in Sri Lanka, recognized
+              for our commitment to style, quality, and customer satisfaction.
+              We aspire to inspire confidence and self-expression through
+              fashion.
+            </p>
+          </div>
+          <div class="vmv-card">
+            <div class="vmv-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>Our Mission</h3>
+            <p>
+              To provide our customers with high-quality, affordable fashion
+              that reflects the latest trends while maintaining timeless appeal.
+              We strive to create an exceptional shopping experience through
+              personalized service and expert styling advice.
+            </p>
+          </div>
+          <div class="vmv-card">
+            <div class="vmv-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Our Values</h3>
+            <p>
+              Quality, integrity, and customer-centricity are at the heart of
+              everything we do. We believe in ethical business practices,
+              sustainable fashion choices, and building lasting relationships
+              with our community.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="values-section">
+      <div class="values-container">
+        <div class="section-header">
+          <h4>WHAT WE STAND FOR</h4>
+          <h2>OUR CORE VALUES</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-gem"></i>
+            </div>
+            <div class="value-content">
+              <h4>Quality Excellence</h4>
+              <p>
+                We source only the finest materials and partner with reputable
+                brands to ensure every piece meets our high standards.
+              </p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="value-content">
+              <h4>Customer First</h4>
+              <p>
+                Your satisfaction is our priority. We go above and beyond to
+                provide personalized service and style guidance.
+              </p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <div class="value-content">
+              <h4>Sustainability</h4>
+              <p>
+                We're committed to sustainable practices, offering eco-friendly
+                options and promoting responsible fashion choices.
+              </p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-lightbulb"></i>
+            </div>
+            <div class="value-content">
+              <h4>Innovation</h4>
+              <p>
+                We stay ahead of trends, continuously updating our collections
+                with fresh styles and cutting-edge designs.
+              </p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <div class="value-content">
+              <h4>Integrity</h4>
+              <p>
+                Honesty and transparency guide our business practices. We build
+                trust through ethical conduct and fair pricing.
+              </p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fas fa-star"></i>
+            </div>
+            <div class="value-content">
+              <h4>Inclusivity</h4>
+              <p>
+                Fashion is for everyone. We celebrate diversity and offer styles
+                for all ages, sizes, and preferences.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="team-container">
+        <div class="section-header">
+          <h4>MEET THE TEAM</h4>
+          <h2>THE PEOPLE BEHIND VOGUE</h2>
+        </div>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-image">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80"
+                alt="Team Member"
+              />
+            </div>
+            <div class="team-info">
+              <h4>Rajesh Kumar</h4>
+              <p>Founder & CEO</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-image">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80"
+                alt="Team Member"
+              />
+            </div>
+            <div class="team-info">
+              <h4>Priya Fernando</h4>
+              <p>Head of Design</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-image">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80"
+                alt="Team Member"
+              />
+            </div>
+            <div class="team-info">
+              <h4>Ashan Silva</h4>
+              <p>Store Manager</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-image">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80"
+                alt="Team Member"
+              />
+            </div>
+            <div class="team-info">
+              <h4>Nisha Perera</h4>
+              <p>Customer Relations</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Section -->
+    <section class="logo-section">
+      <div class="logo-container">
+        <img src="./images/logo1.png" alt="Logo 1" />
+      </div>
+      <div class="logo-container">
+        <img src="./images/logo2.png" alt="Logo 2" />
+      </div>
+      <div class="logo-container">
+        <img src="./images/logo3.png" alt="Logo 3" />
+      </div>
+      <div class="logo-container">
+        <img src="./images/logo4.png" alt="Logo 4" />
+      </div>
+      <div class="logo-container">
+        <img src="./images/logo5.png" alt="Logo 5" />
+      </div>
+      <div class="logo-container">
+        <img src="./images/logo6.png" alt="Logo 5" />
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <div class="brand">Vogue</div>
+        </div>
+        <div class="footer-icons">
+          <div class="footer-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+            <p>FREE SHIPPING & RETURN POLICY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-calendar-days"></i>
+            <p>90-DAY WARRANTY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-box"></i>
+            <p>NEW PRODUCT OFFERINGS & DEALS</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-phone"></i>
+            <p>+94 11 223 234 34</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-envelope"></i>
+            <p>vogue@gmail.com</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>No:2, Colombo</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          2025@. All Rights Reserverd. Design By Thamashi
+          <i class="fa-regular fa-heart icon1"></i>
+        </p>
+      </div>
+      <div class="socialicons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-pinterest"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      const dropdowns = document.querySelectorAll(".dropdown");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      dropdowns.forEach((dropdown) => {
+        dropdown.addEventListener("click", (e) => {
+          if (window.innerWidth <= 768) {
+            e.preventDefault();
+            dropdown.classList.toggle("active");
+          }
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!menuToggle.contains(e.target) && !navLinks.contains(e.target)) {
+          navLinks.classList.remove("active");
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+          navLinks.classList.remove("active");
+          dropdowns.forEach((dropdown) => {
+            dropdown.classList.remove("active");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

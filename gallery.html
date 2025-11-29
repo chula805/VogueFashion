@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vogue - Clothing Website</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!--- favicon -->
+    <link
+      rel="shortcut icon"
+      href="./images/favicon.ico.png"
+      type="image/x-icon"
+    />
+
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <p>
+          10% DISCOUNT FOR REGISTERED USERS & FREE SHIPPING FOR ORDERS OVER $70
+          PLUS FREE RETURNS
+        </p>
+      </div>
+      <nav class="navbar">
+        <div class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="index.html" 
+              >HOME <i class="fa-solid fa-house icon"></i
+            ></a>
+          </li>
+          <li>
+            <a href="about.html">ABOUT <i class="fas fa-info-circle"></i></a>
+          </li>
+          <li class="dropdown">
+            <a href="#">SHOP <i class="fas fa-shopping-bag"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="shop-mens.html">Men</a></li>
+              <li><a href="shop-womens.html">Women</a></li>
+              <li><a href="shop-kids.html">Kids</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="gallery.html" class="active"
+              >CATALOG <i class="fa-solid fa-images"></i
+            ></a>
+          </li>
+          <li>
+            <a href="contact.html"
+              >CONTACT <i class="fa-solid fa-headset icon"></i
+            ></a>
+          </li>
+        </ul>
+        <div class="brand">Vogue</div>
+        <div class="icons">
+          <a href="#"><i class="fa-solid fa-magnifying-glass icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-user icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-heart icon1"></i></a>
+          <a href="#"><i class="fas fa-shopping-cart shopbag icon1"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <section class="catalog-hero">
+      <h1>COLLECTION & CATALOG</h1>
+      <p>
+        Explore our complete collection and detailed catalog of premium fashion
+        items
+      </p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+      <div class="section-header">
+        <h2>OUR COLLECTION GALLERY</h2>
+        <p>Discover the latest trends and timeless styles from Vogue</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Summer Collection</h3>
+            <p>Light & Breezy Dresses</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Casual Wear</h3>
+            <p>Comfortable & Stylish</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Accessories</h3>
+            <p>Complete Your Look</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Formal Wear</h3>
+            <p>Elegant & Professional</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Activewear</h3>
+            <p>Performance & Style</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img
+            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80"
+            alt="Fashion Item"
+          />
+          <div class="gallery-overlay">
+            <h3>Evening Wear</h3>
+            <p>Sophisticated & Chic</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section">
+      <div class="catalog-container">
+        <div class="section-header">
+          <h2>PRODUCT CATALOG</h2>
+          <p>Complete inventory organized by category</p>
+        </div>
+
+        <!-- Tops Category -->
+        <div class="category-section">
+          <div class="category-header">
+            <h3><i class="fas fa-tshirt"></i> TOPS</h3>
+          </div>
+          <div class="table-wrapper">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Item Code</th>
+                  <th>Item Name</th>
+                  <th>Description</th>
+                  <th>Price (LKR)</th>
+                  <th>Available Sizes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="item-code">TOP-001</td>
+                  <td>Classic White Shirt</td>
+                  <td>100% Cotton, Button-down collar</td>
+                  <td class="price">3,500</td>
+                  <td>S, M, L, XL, XXL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">TOP-002</td>
+                  <td>Casual T-Shirt</td>
+                  <td>Cotton blend, Round neck</td>
+                  <td class="price">1,800</td>
+                  <td>S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">TOP-003</td>
+                  <td>Polo Shirt</td>
+                  <td>Premium cotton, Collar design</td>
+                  <td class="price">2,500</td>
+                  <td>M, L, XL, XXL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">TOP-004</td>
+                  <td>Striped Blouse</td>
+                  <td>Polyester blend, V-neck</td>
+                  <td class="price">2,900</td>
+                  <td>XS, S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">TOP-005</td>
+                  <td>Crop Top</td>
+                  <td>Cotton spandex, Fitted style</td>
+                  <td class="price">1,500</td>
+                  <td>XS, S, M, L</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Bottoms Category -->
+        <div class="category-section">
+          <div class="category-header">
+            <h3><i class="fas fa-socks"></i> BOTTOMS</h3>
+          </div>
+          <div class="table-wrapper">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Item Code</th>
+                  <th>Item Name</th>
+                  <th>Description</th>
+                  <th>Price (LKR)</th>
+                  <th>Available Sizes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="item-code">BTM-001</td>
+                  <td>Slim Fit Jeans</td>
+                  <td>Denim, Stretch fabric</td>
+                  <td class="price">4,500</td>
+                  <td>28, 30, 32, 34, 36</td>
+                </tr>
+                <tr>
+                  <td class="item-code">BTM-002</td>
+                  <td>Chino Pants</td>
+                  <td>Cotton twill, Classic fit</td>
+                  <td class="price">3,800</td>
+                  <td>30, 32, 34, 36, 38</td>
+                </tr>
+                <tr>
+                  <td class="item-code">BTM-003</td>
+                  <td>Cargo Shorts</td>
+                  <td>Cotton blend, Multiple pockets</td>
+                  <td class="price">2,200</td>
+                  <td>S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">BTM-004</td>
+                  <td>Pleated Skirt</td>
+                  <td>Polyester, A-line design</td>
+                  <td class="price">2,800</td>
+                  <td>XS, S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">BTM-005</td>
+                  <td>Leggings</td>
+                  <td>Spandex blend, High waist</td>
+                  <td class="price">1,600</td>
+                  <td>XS, S, M, L</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Dresses Category -->
+        <div class="category-section">
+          <div class="category-header">
+            <h3><i class="fas fa-female"></i> DRESSES</h3>
+          </div>
+          <div class="table-wrapper">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Item Code</th>
+                  <th>Item Name</th>
+                  <th>Description</th>
+                  <th>Price (LKR)</th>
+                  <th>Available Sizes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="item-code">DRS-001</td>
+                  <td>Maxi Dress</td>
+                  <td>Floral print, Long length</td>
+                  <td class="price">5,500</td>
+                  <td>XS, S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">DRS-002</td>
+                  <td>Cocktail Dress</td>
+                  <td>Satin fabric, Knee length</td>
+                  <td class="price">7,200</td>
+                  <td>S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">DRS-003</td>
+                  <td>Casual Sundress</td>
+                  <td>Cotton, Summer style</td>
+                  <td class="price">3,200</td>
+                  <td>XS, S, M, L</td>
+                </tr>
+                <tr>
+                  <td class="item-code">DRS-004</td>
+                  <td>Evening Gown</td>
+                  <td>Chiffon, Elegant design</td>
+                  <td class="price">12,500</td>
+                  <td>S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">DRS-005</td>
+                  <td>Shift Dress</td>
+                  <td>Linen blend, Office wear</td>
+                  <td class="price">4,800</td>
+                  <td>XS, S, M, L, XL</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Accessories Category -->
+        <div class="category-section">
+          <div class="category-header">
+            <h3><i class="fas fa-hat-cowboy"></i> ACCESSORIES</h3>
+          </div>
+          <div class="table-wrapper">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th>Item Code</th>
+                  <th>Item Name</th>
+                  <th>Description</th>
+                  <th>Price (LKR)</th>
+                  <th>Available Sizes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="item-code">ACC-001</td>
+                  <td>Leather Belt</td>
+                  <td>Genuine leather, Metal buckle</td>
+                  <td class="price">2,500</td>
+                  <td>S, M, L, XL</td>
+                </tr>
+                <tr>
+                  <td class="item-code">ACC-002</td>
+                  <td>Scarf</td>
+                  <td>Silk blend, Multiple colors</td>
+                  <td class="price">1,200</td>
+                  <td>One Size</td>
+                </tr>
+                <tr>
+                  <td class="item-code">ACC-003</td>
+                  <td>Sunglasses</td>
+                  <td>UV protection, Polarized</td>
+                  <td class="price">3,800</td>
+                  <td>One Size</td>
+                </tr>
+                <tr>
+                  <td class="item-code">ACC-004</td>
+                  <td>Handbag</td>
+                  <td>Faux leather, Crossbody style</td>
+                  <td class="price">4,500</td>
+                  <td>One Size</td>
+                </tr>
+                <tr>
+                  <td class="item-code">ACC-005</td>
+                  <td>Watch</td>
+                  <td>Quartz movement, Stainless steel</td>
+                  <td class="price">6,800</td>
+                  <td>Adjustable</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Size Chart Section -->
+    <section class="size-chart-section">
+      <div class="size-chart-container">
+        <div class="section-header">
+          <h2>SIZE CHART</h2>
+          <p>Find your perfect fit with our detailed size guide</p>
+        </div>
+
+        <h3 style="margin: 40px 0 20px 0; font-size: 20px; color: #000">
+          Women's Clothing
+        </h3>
+        <div class="table-wrapper">
+          <table class="size-chart-table">
+            <thead>
+              <tr>
+                <th>Size</th>
+                <th>Bust (inches)</th>
+                <th>Waist (inches)</th>
+                <th>Hips (inches)</th>
+                <th>Length (inches)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="size-label">XS</td>
+                <td>32-34</td>
+                <td>24-26</td>
+                <td>34-36</td>
+                <td>28-30</td>
+              </tr>
+              <tr>
+                <td class="size-label">S</td>
+                <td>34-36</td>
+                <td>26-28</td>
+                <td>36-38</td>
+                <td>30-32</td>
+              </tr>
+              <tr>
+                <td class="size-label">M</td>
+                <td>36-38</td>
+                <td>28-30</td>
+                <td>38-40</td>
+                <td>32-34</td>
+              </tr>
+              <tr>
+                <td class="size-label">L</td>
+                <td>38-40</td>
+                <td>30-32</td>
+                <td>40-42</td>
+                <td>34-36</td>
+              </tr>
+              <tr>
+                <td class="size-label">XL</td>
+                <td>40-42</td>
+                <td>32-34</td>
+                <td>42-44</td>
+                <td>36-38</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin: 40px 0 20px 0; font-size: 20px; color: #000">
+          Men's Clothing
+        </h3>
+        <div class="table-wrapper">
+          <table class="size-chart-table">
+            <thead>
+              <tr>
+                <th>Size</th>
+                <th>Chest (inches)</th>
+                <th>Waist (inches)</th>
+                <th>Shoulder (inches)</th>
+                <th>Sleeve (inches)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="size-label">S</td>
+                <td>36-38</td>
+                <td>28-30</td>
+                <td>17-17.5</td>
+                <td>32-33</td>
+              </tr>
+              <tr>
+                <td class="size-label">M</td>
+                <td>38-40</td>
+                <td>30-32</td>
+                <td>17.5-18</td>
+                <td>33-34</td>
+              </tr>
+              <tr>
+                <td class="size-label">L</td>
+                <td>40-42</td>
+                <td>32-34</td>
+                <td>18-18.5</td>
+                <td>34-35</td>
+              </tr>
+              <tr>
+                <td class="size-label">XL</td>
+                <td>42-44</td>
+                <td>34-36</td>
+                <td>18.5-19</td>
+                <td>35-36</td>
+              </tr>
+              <tr>
+                <td class="size-label">XXL</td>
+                <td>44-46</td>
+                <td>36-38</td>
+                <td>19-19.5</td>
+                <td>36-37</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <div class="brand">Vogue</div>
+        </div>
+        <div class="footer-icons">
+          <div class="footer-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+            <p>FREE SHIPPING & RETURN POLICY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-calendar-days"></i>
+            <p>90-DAY WARRANTY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-box"></i>
+            <p>NEW PRODUCT OFFERINGS & DEALS</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-phone"></i>
+            <p>+94 11 223 234 34</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-envelope"></i>
+            <p>vogue@gmail.com</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>No:2, Colombo</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          2025@. All Rights Reserverd. Design By Thamashi
+          <i class="fa-regular fa-heart icon1"></i>
+        </p>
+      </div>
+      <div class="socialicons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-pinterest"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      const dropdowns = document.querySelectorAll(".dropdown");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      dropdowns.forEach((dropdown) => {
+        dropdown.addEventListener("click", (e) => {
+          if (window.innerWidth <= 768) {
+            e.preventDefault();
+            dropdown.classList.toggle("active");
+          }
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!menuToggle.contains(e.target) && !navLinks.contains(e.target)) {
+          navLinks.classList.remove("active");
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+          navLinks.classList.remove("active");
+          dropdowns.forEach((dropdown) => {
+            dropdown.classList.remove("active");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vogue - Clothing Website</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!--- favicon -->
+    <link
+      rel="shortcut icon"
+      href="./images/favicon.ico.png"
+      type="image/x-icon"
+    />
+
+    <!--font awesome cdn-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <p>
+          10% DISCOUNT FOR REGISTERED USERS & FREE SHIPPING FOR ORDERS OVER $70
+          PLUS FREE RETURNS
+        </p>
+      </div>
+      <nav class="navbar">
+        <div class="menu-toggle" id="menuToggle">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="index.html" 
+              >HOME <i class="fa-solid fa-house icon"></i
+            ></a>
+          </li>
+          <li>
+            <a href="about.html">ABOUT <i class="fas fa-info-circle"></i></a>
+          </li>
+          <li class="dropdown">
+            <a href="#">SHOP <i class="fas fa-shopping-bag"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="shop-mens.html">Men</a></li>
+              <li><a href="shop-womens.html">Women</a></li>
+              <li><a href="shop-kids.html">Kids</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="gallery.html"
+              >CATALOG <i class="fa-solid fa-images"></i
+            ></a>
+          </li>
+          <li>
+            <a href="contact.html" class="active"
+              >CONTACT <i class="fa-solid fa-headset icon"></i
+            ></a>
+          </li>
+        </ul>
+        <div class="brand">Vogue</div>
+        <div class="icons">
+          <a href="#"><i class="fa-solid fa-magnifying-glass icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-user icon1"></i></a>
+          <a href="#"><i class="fa-regular fa-heart icon1"></i></a>
+          <a href="#"><i class="fas fa-shopping-cart shopbag icon1"></i></a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-container">
+        <div class="contact-details">
+          <h2>Contact Us</h2>
+          <div class="contact-info">
+            <i class="fa-solid fa-phone"></i>
+            <p>+94 11 223 234 34</p>
+          </div>
+          <div class="contact-info">
+            <i class="fa-solid fa-envelope"></i>
+            <p>vogue@gmail.com</p>
+          </div>
+          <div class="contact-info">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>No:2, Colombo, Sri Lanka</p>
+          </div>
+          <div class="contact-info">
+            <i class="fa-solid fa-clock"></i>
+            <p>Mon - Sat: 9:00 AM - 8:00 PM<br />Sunday: 10:00 AM - 6:00 PM</p>
+          </div>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126743.58638731438!2d79.7738027782896!3d6.922001981814483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo!5e0!3m2!1sen!2slk!4v1764414745905!5m2!1sen!2slk"
+              width="600"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h2>Get In Touch</h2>
+          <form action="submit_form.php" method="POST">
+            <div class="form-group">
+              <label for="name">Name<span class="required">*</span></label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email<span class="required">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email address"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject"
+                >Subject<span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="Enter subject"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="purpose"
+                >Purpose of Inquiry<span class="required">*</span></label
+              >
+              <select id="purpose" name="purpose" required>
+                <option value="" disabled selected>-- Select Purpose --</option>
+                <option value="general">General Inquiry</option>
+                <option value="order-status">Order Status</option>
+                <option value="product">Product Inquiry</option>
+                <option value="feedback">Feedback/Suggestions</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label
+                >Preferred Contact Method<span class="required">*</span></label
+              >
+              <div class="checkbox-group">
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="contact-email"
+                    name="contact_method[]"
+                    value="email"
+                  />
+                  <label for="contact-email">Email</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="contact-call"
+                    name="contact_method[]"
+                    value="call"
+                  />
+                  <label for="contact-call">Call</label>
+                </div>
+                <div class="checkbox-item">
+                  <input
+                    type="checkbox"
+                    id="contact-text"
+                    name="contact_method[]"
+                    value="text"
+                  />
+                  <label for="contact-text">Text</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message"
+                >Message<span class="required">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="button-group">
+              <button type="submit" class="submit-btn">Submit</button>
+              <button type="reset" class="reset-btn">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-logo">
+          <div class="brand">Vogue</div>
+        </div>
+        <div class="footer-icons">
+          <div class="footer-icon">
+            <i class="fa-solid fa-truck-fast"></i>
+            <p>FREE SHIPPING & RETURN POLICY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-calendar-days"></i>
+            <p>90-DAY WARRANTY</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-box"></i>
+            <p>NEW PRODUCT OFFERINGS & DEALS</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-phone"></i>
+            <p>+94 11 223 234 34</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-envelope"></i>
+            <p>vogue@gmail.com</p>
+          </div>
+          <div class="footer-icon">
+            <i class="fa-solid fa-location-dot"></i>
+            <p>No:2, Colombo</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          2025@. All Rights Reserverd. Design By Thamashi
+          <i class="fa-regular fa-heart icon1"></i>
+        </p>
+      </div>
+      <div class="socialicons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-pinterest"></i>
+        <i class="fa-brands fa-tiktok"></i>
+      </div>
+    </footer>
+
+    <script>
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      const dropdowns = document.querySelectorAll(".dropdown");
+
+      menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+
+      dropdowns.forEach((dropdown) => {
+        dropdown.addEventListener("click", (e) => {
+          if (window.innerWidth <= 768) {
+            e.preventDefault();
+            dropdown.classList.toggle("active");
+          }
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!menuToggle.contains(e.target) && !navLinks.contains(e.target)) {
+          navLinks.classList.remove("active");
+        }
+      });
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 768) {
+          navLinks.classList.remove("active");
+          dropdowns.forEach((dropdown) => {
+            dropdown.classList.remove("active");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
